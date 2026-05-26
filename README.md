@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Lasagnezio0
-- 👀 I’m interested in segmentation fault
-- 🌱 I’m currently learning Java(C++ better)
+- 👀 I’m interested in cybersecurity 
+- 🌱 I’m currently learning idk really...
 - 💞️ I’m looking to collaborate on ... with BIGA team
 - 📫 How to reach me: come to bologna la rossa
 
