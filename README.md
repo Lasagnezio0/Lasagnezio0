@@ -7,11 +7,10 @@
 </p>
 
 ### 👋 Chi sono
-- 🔐 Lavoro in **cybersecurity** come indipendente
-- 🧩 Pratico soprattutto **reverse engineering** e **binary exploitation**
-- 🛠️ Con i miei amici ho fondato **BIGA team**, la nostra software house
-- ☕ Ogni tanto scrivo un po' di backend in Java
-- 📍 Bologna
+- 🔐 Lavoro nell'ambito di telecomunicazioni ma ho una passione per la **cybersecurity**
+- 🧩 Pratico soprattutto **reverse engineering** e **binary exploitation** in modo indipendente 
+- 🛠️ Con i miei amici sono dipendente oramai **BIGA team**, la nostra software house
+- 📍 Bologna(ina)
 
 ### 🧰 Strumenti
 <p>
