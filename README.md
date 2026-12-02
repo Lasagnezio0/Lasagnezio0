@@ -5,7 +5,7 @@
 ### 👋 Chi sono
 - 🔐 Lavoro in **cybersecurity** come indipendente
 - 🧩 Pratico soprattutto **reverse engineering** e **binary exploitation**
-- 🛠️ Con i miei amici ho fondato **BIGA team**, la nostra software house
+- 🛠️ Dipendente di BIGA GAMING, la nostra software house
 - ☕ Ogni tanto scrivo un po' di backend in Java
 - 📍 Bologna
 
@@ -26,6 +26,6 @@
 >
 > `Rust` · `Java` · `Spring Boot` · `WebSocket`
 
----
-
-<p align="center"><i>🔥 Il loop ricomincia tra 22 minuti.</i></p>
+### 🌀 Traduci il muro
+Sul mio sito trovi un muro di spirali da tradurre: passaci sopra con il mouse e scopri frammenti su di me.
+**👉 [lasagnezio0.github.io](https://lasagnezio0.github.io)**
